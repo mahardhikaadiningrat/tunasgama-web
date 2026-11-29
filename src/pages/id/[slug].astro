@@ -80,7 +80,7 @@ const settings = await getSiteSettings('id');
             const message = (document.getElementById('wa-message-id') as HTMLTextAreaElement).value;
 
             const text = `Halo Tunas Gama School, saya ingin bertanya:\n\n*Nama Orang Tua:* ${name}\n*Email/WA:* ${contact}\n*Pesan/Usia Anak:* ${message}`;
-            window.open(`https://wa.me/${cleanPhone}?text=${encodeURIComponent(text)}`, '_blank');
+            window.open(`https://wa.me/${cleanPhone}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
           });
         </script>
       </div>
